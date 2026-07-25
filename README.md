@@ -9,7 +9,7 @@ A simple Go web scraper that fetches quotes and their authors from [quotes.toscr
 ## Setup
 
 ```bash
-git clone https://github.com/yourusername/Golang.git
+git clone https://github.com/Exterval/GolangQuoteScraper.git
 cd Golang
 go mod download
 ```
